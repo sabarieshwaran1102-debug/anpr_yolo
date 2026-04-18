@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚗 ANPR System - Indian Vehicle Plate Recognition
 
 [![Python](https://img.shields.io/badge/Python-3.10-blue.svg)](https://python.org)
@@ -305,3 +306,7 @@ For issues and feature requests:
 ---
 
 **Built with ❤️ for Indian vehicle recognition**
+=======
+# anpr-system
+Automatic Number Plate Recognition for Indian Vehicles
+>>>>>>> 6bc0029a748e91aea6abc224f875271617c9f857
